@@ -1,0 +1,3 @@
+My Daily Notes App
+- Learn Git
+- Build projects
